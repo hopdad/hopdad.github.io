@@ -15,7 +15,7 @@ stats:
     label: 'Self-contained tools, each with its own tests'
 githubUrl: 'https://github.com/hopdad/ATS'
 status: 'active'
-completedDate: 2026-09-13
+completedDate: 2026-09-14
 category: 'tools'
 ---
 
@@ -41,6 +41,8 @@ Building against a simulator first caught two bugs before a single byte of real 
 
 The real telemetry arrives as a C struct in shared memory, where a wrong field offset decodes to a plausible number instead of an error. So the reader refuses to run without the plugin's own layout rather than guessing one.
 
-## Outcome
+## Where it stands
 
-Economy Chest and Mod Doctor are working tools with 52 and 49 checks. Cab Deck's first phase — the telemetry bridge — is built with 49 unit tests; the dashboard and in-game controls are planned next.
+Economy Chest and Mod Doctor are complete, with 52 and 49 checks. Cab Deck's first phase — the telemetry bridge — is built with 49 unit tests; the dashboard and in-game controls are planned next.
+
+All three were built on a machine without the game installed, so every check runs against generated mod folders, sample files, and simulated telemetry. Each tool's docs now list what only a real install can confirm: the economy file's attribute names, the telemetry layout, and — most important, because every conflict verdict rests on it — which end of the Mod Manager's list wins.

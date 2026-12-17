@@ -185,7 +185,12 @@ const jsonLd = {
     {
       stats.length > 0 && (
         <section class="container-wide mt-16" aria-label="Results">
-          <ul class="project-stats grid border-t border-line sm:grid-cols-3">
+          <ul
+            class:list={[
+              'project-stats grid border-t border-line',
+              stats.length === 4 ? 'project-stats--four sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-3',
+            ]}
+          >
             {stats.map((stat, i) => (
               <li data-reveal style={`--reveal-delay: ${i * 90}`}>
                 <p class="font-display text-[clamp(2.75rem,5.5vw,4.5rem)] font-medium leading-none tracking-tight [font-variation-settings:'opsz'_144]">
@@ -329,6 +334,16 @@ const jsonLd = {
     .project-stats > li + li {
       padding-left: 1.5rem;
       border-left: 1px solid rgb(var(--line));
+    }
+  }
+  /* Four stats sit two by two until there's room for one row of four. */
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .project-stats.project-stats--four > li:nth-child(odd) {
+      padding-left: 0;
+      border-left: 0;
+    }
+    .project-stats--four > li:nth-child(-n + 2) {
+      border-bottom: 1px solid rgb(var(--line));
     }
   }
 

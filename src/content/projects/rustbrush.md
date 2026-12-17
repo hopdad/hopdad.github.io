@@ -10,7 +10,7 @@ stats:
   - value: '8,800+'
     label: 'Lines of Rust across three crates'
   - value: '70'
-    label: 'Unit tests on the color and planning core'
+    label: 'Unit tests on color, planning, and painting'
   - value: '18'
     label: 'Canvas presets, one for every sign type'
 githubUrl: 'https://github.com/hopdad/RustBrush'
@@ -37,6 +37,7 @@ Anti-cheat safety was a design constraint from the start. RustBrush uses only OS
 - An adaptive 512-color palette built with k-means++ clustering in Lab space
 - Four painting strategies, with line detection that turns horizontal runs into single shift-click strokes
 - A 2-opt path optimizer that reorders paint segments to minimize total mouse travel
+- A two-pass mode that fills solid blocks with a large brush first, then finishes the detail at brush size one — for a solid-color 256×256 image with a size-8 brush, about 1,000 clicks instead of 65,000
 - Adaptive delays that tune painting speed from successes and failures
 - Session save and resume, GIF frames for animated signs, and a built-in text and clipart builder
 
@@ -46,4 +47,4 @@ Speed and fidelity pull against each other. Every palette switch and every mouse
 
 ## Outcome
 
-Version 0.2 shipped with Windows builds produced by GitHub Actions, full documentation — getting started, a user guide, a CLI reference, and troubleshooting — and 70 unit tests covering the color and planning core. It's open source under the MIT license.
+Version 0.2 shipped with Windows builds produced by GitHub Actions and full documentation — getting started, a user guide, a CLI reference, and troubleshooting. Since then, two-pass painting, an update check at startup, and automatic fitting of the image to the selected canvas have landed, and the suite has grown to 70 unit tests. It's open source under the MIT license.

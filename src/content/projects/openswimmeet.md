@@ -7,7 +7,7 @@ thumbnailAlt: 'Top-down view of an eight-lane pool where the top seeds swim the 
 techStack: ['Python', 'Tkinter', 'SQLite', 'ReportLab', 'pytest', 'Claude AI']
 stats:
   - value: '92'
-    label: 'Tests for the HY3 file parser'
+    label: 'Automated tests, from HY3 import to team scoring'
   - value: '15'
     label: 'Tables in the meet database'
 githubUrl: 'https://github.com/hopdad/OpenSwimMeet'
@@ -34,7 +34,9 @@ A Tkinter desktop app over a SQLite meet database, so a meet runs on any laptop 
 
 ## Challenges
 
-HY3 files are fixed-width, and times arrive as strings like `1:23.45`, bare seconds, or `NT` for no time. The parser normalizes all of it — minutes, hours, and no-times — and it's the most heavily tested part of the app, with 92 tests.
+HY3 files are fixed-width, and times arrive as strings like `1:23.45`, bare seconds, or `NT` for no time. The parser normalizes all of it — minutes, hours, and no-times — and the time conversion has its own tests, including a round trip from string to seconds and back.
+
+The rest of the app is tested the same way: 92 tests in all, covering seeding, results, DQ codes, relay legs and seeding, team scoring, undo, and backups.
 
 ## Outcome
 
