@@ -1,7 +1,8 @@
 ---
 title: 'LaunchPad Dock Planner'
 description: "A web app that turns a shipping dock's nightly cube numbers into trailer counts and multi-stop peddle runs, sends the plan to dispatch, and keeps loaders and the dock clerk in step on tablets."
-featured: false
+featured: true
+order: 1
 thumbnail: '../../assets/projects/launchpad.svg'
 thumbnailAlt: 'A scanned cube sheet with OCR boxes feeding trailers packed by bin packing, and a multi-stop delivery route'
 techStack:

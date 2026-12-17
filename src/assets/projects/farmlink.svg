@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+<title>FarmLink event ledger</title>
+<desc>Side elevations of a tractor and a combine in a field write their events through files (modSettings) into an append-only ledger tape of numbered lines: the tractor writes 1041, field work seeding; 1042 is a money event for a sale; the combine writes 1043, a harvest on field 12. Where an older save was reloaded the tape forks like a rail switch. The old branch, 1044 money fuel and 1045 field work tillage, runs onto a dashed siding marked not counted; the active branch continues with 1044, a session event naming fork 1043, and 1045, a worker stop for out of fuel, then passes through the bridge over the home network to a phone showing speed and engine gauges, a worker board with Stop buttons, and an alert that a worker stopped out of fuel. Footer: 11 event types keyed by save, branch and sequence; 395 tests.</desc>
+<style>.flow{animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-20}}.blink{animation:blink 2.4s ease-in-out infinite}@keyframes blink{50%{opacity:.25}} @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172621"/><stop offset="1" stop-color="#0E1713"/></linearGradient>
+  <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="tapeIn"><rect x="120" y="440" width="140" height="130" fill="url(#fadeL)"/><rect x="260" y="440" width="560" height="130" fill="#fff"/></mask>
+  <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1.4"/></marker>
+  <marker id="ahA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#EC9268" stroke-width="1.6"/></marker>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<path d="M0 20H1200M0 44H1200M0 68H1200M0 92H1200M0 116H1200M0 140H1200M0 164H1200M0 188H1200M0 212H1200M0 236H1200M0 260H1200M0 284H1200M0 308H1200M0 332H1200M0 356H1200M0 380H1200M0 404H1200M0 428H1200M0 452H1200M0 476H1200M0 500H1200M0 524H1200M0 548H1200M0 572H1200M0 596H1200M0 620H1200M0 644H1200M0 668H1200M0 692H1200M0 716H1200M0 740H1200M0 764H1200M0 788H1200" stroke="#F4EFE3" stroke-opacity="0.03" stroke-width="1"/>
+<path d="M190 0V800M196 0V800M1004 0V800M1010 0V800" stroke="#F4EFE3" stroke-opacity="0.06" stroke-width="1"/>
+<text x="232" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="start">IN GAME · LUA MOD</text>
+<text x="976" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="end">PHONE · HOME NETWORK</text>
+<line x1="214" y1="300" x2="760" y2="300" stroke="#F4EFE3" stroke-opacity="0.4" stroke-width="1.2"/>
+<path d="M236 302l-7 9M248 302l-7 9M260 302l-7 9M272 302l-7 9M284 302l-7 9M296 302l-7 9M308 302l-7 9M320 302l-7 9M332 302l-7 9M344 302l-7 9M356 302l-7 9M368 302l-7 9M380 302l-7 9M392 302l-7 9M404 302l-7 9M416 302l-7 9M428 302l-7 9M440 302l-7 9M452 302l-7 9M464 302l-7 9M476 302l-7 9M488 302l-7 9M500 302l-7 9M512 302l-7 9M524 302l-7 9M536 302l-7 9M548 302l-7 9M560 302l-7 9M572 302l-7 9M584 302l-7 9M596 302l-7 9M608 302l-7 9M620 302l-7 9M632 302l-7 9M644 302l-7 9M656 302l-7 9M668 302l-7 9M680 302l-7 9M692 302l-7 9M704 302l-7 9M716 302l-7 9M728 302l-7 9M740 302l-7 9M752 302l-7 9" stroke="#F4EFE3" stroke-opacity="0.14" stroke-width="1"/>
+<path d="M222 300v-4M229 300v-4M236 300v-4M243 300v-4M250 300v-4M257 300v-4M264 300v-4M271 300v-4M278 300v-4M285 300v-4M292 300v-4M299 300v-4M306 300v-4M313 300v-4M320 300v-4M327 300v-4M334 300v-4M341 300v-4M348 300v-4M355 300v-4M362 300v-4M369 300v-4M376 300v-4M383 300v-4M390 300v-4M397 300v-4" stroke="#F4EFE3" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M656 300v-22M656 278l-2 -5M656 278l2 -5M662 300v-24M662 276l-2 -5M662 276l2 -5M668 300v-26M668 274l-2 -5M668 274l2 -5M674 300v-23M674 277l-2 -5M674 277l2 -5M680 300v-25M680 275l-2 -5M680 275l2 -5M686 300v-22M686 278l-2 -5M686 278l2 -5M692 300v-24M692 276l-2 -5M692 276l2 -5M698 300v-26M698 274l-2 -5M698 274l2 -5M704 300v-23M704 277l-2 -5M704 277l2 -5M710 300v-25M710 275l-2 -5M710 275l2 -5M716 300v-22M716 278l-2 -5M716 278l2 -5M722 300v-24M722 276l-2 -5M722 276l2 -5M728 300v-26M728 274l-2 -5M728 274l2 -5M734 300v-23M734 277l-2 -5M734 277l2 -5M740 300v-25M740 275l-2 -5M740 275l2 -5M746 300v-22M746 278l-2 -5M746 278l2 -5" stroke="#F4EFE3" stroke-opacity="0.3" stroke-width="1"/>
+<g>
+<path d="M246 236 L250 192 H300 L304 236 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 190 H308" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256 198 H296 L299 230 H253 Z" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M276 198 V230" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M300 240 H352 Q358 240 358 246 V266 H300 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352 246 V262" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/><path d="M310 248 H344" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/><path d="M310 256 H344" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M314 240 V210 M311 210 H317" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262 266 H356" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 264 A42 42 0 0 1 310 264" fill="none" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="268" cy="264" r="36" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="268" cy="264" r="22" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="268" cy="264" r="7" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M300 264L304 264M298.9 272.3L302.8 273.3M295.7 280L299.2 282M290.6 286.6L293.5 289.5M284 291.7L286 295.2M276.3 294.9L277.3 298.8M268 296L268 300M259.7 294.9L258.7 298.8M252 291.7L250 295.2M245.4 286.6L242.5 289.5M240.3 280L236.8 282M237.1 272.3L233.2 273.3M236 264L232 264M237.1 255.7L233.2 254.7M240.3 248L236.8 246M245.4 241.4L242.5 238.5M252 236.3L250 232.8M259.7 233.1L258.7 229.2M268 232L268 228M276.3 233.1L277.3 229.2M284 236.3L286 232.8M290.6 241.4L293.5 238.5M295.7 248L299.2 246M298.9 255.7L302.8 254.7" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M278 264h0.01M273 272.7h0.01M263 272.7h0.01M258 264h0.01M263 255.3h0.01M273 255.3h0.01" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="338" cy="280" r="20" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="338" cy="280" r="12" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="338" cy="280" r="4" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M354 280L358 280M352.4 286.9L356 288.7M348 292.5L350.5 295.6M341.6 295.6L342.5 299.5M334.4 295.6L333.5 299.5M328 292.5L325.5 295.6M323.6 286.9L320 288.7M322 280L318 280M323.6 273.1L320 271.3M328 267.5L325.5 264.4M334.4 264.4L333.5 260.5M341.6 264.4L342.5 260.5M348 267.5L350.5 264.4M352.4 273.1L356 271.3" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M345 280h0.01M341.5 286.1h0.01M334.5 286.1h0.01M331 280h0.01M334.5 273.9h0.01M341.5 273.9h0.01" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g transform="translate(36 0)">
+<path d="M402 198 L410 166 H508 L514 198" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M418 174 H502" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M400 196 L404 190 L496 156 L500 162 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M494 158 L500 157 L502 170 L497 171 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M376 198 H540 V262 H376 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386 210 H452 V240 H386 Z" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M392 216 H446 M392 223 H446 M392 230 H446" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M376 238 L362 246 V256 L376 258" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M512 198 V156 H552 L560 198 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 152 H562" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520 162 H548 L554 192 H520 Z" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M540 214 L578 252 V270 L540 252 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M572 248 H592 L612 290 H572 Z" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M576 262 H600" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M552 206 L590 234" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="594" cy="236" r="15" fill="none" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M594 236L608.3 240.4M594 236L597.3 250.6M594 236L583 246.2M594 236L579.7 231.6M594 236L590.7 221.4M594 236L605 225.8" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="498" cy="262" r="38" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="498" cy="262" r="24" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="498" cy="262" r="8" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M532 262L536 262M531 270.1L534.9 271.1M528.1 277.8L531.6 279.7M523.4 284.5L526.4 287.2M517.3 290L519.6 293.3M510.1 293.8L511.5 297.5M502.1 295.8L502.6 299.7M493.9 295.8L493.4 299.7M485.9 293.8L484.5 297.5M478.7 290L476.4 293.3M472.6 284.5L469.6 287.2M467.9 277.8L464.4 279.7M465 270.1L461.1 271.1M464 262L460 262M465 253.9L461.1 252.9M467.9 246.2L464.4 244.3M472.6 239.5L469.6 236.8M478.7 234L476.4 230.7M485.9 230.2L484.5 226.5M493.9 228.2L493.4 224.3M502.1 228.2L502.6 224.3M510.1 230.2L511.5 226.5M517.3 234L519.6 230.7M523.4 239.5L526.4 236.8M528.1 246.2L531.6 244.3M531 253.9L534.9 252.9" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M509 262h0.01M503.5 271.5h0.01M492.5 271.5h0.01M487 262h0.01M492.5 252.5h0.01M503.5 252.5h0.01" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="402" cy="278" r="22" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.78" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="402" cy="278" r="13" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="402" cy="278" r="4" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M420 278L424 278M418.6 284.9L422.3 286.4M414.7 290.7L417.6 293.6M408.9 294.6L410.4 298.3M402 296L402 300M395.1 294.6L393.6 298.3M389.3 290.7L386.4 293.6M385.4 284.9L381.7 286.4M384 278L380 278M385.4 271.1L381.7 269.6M389.3 265.3L386.4 262.4M395.1 261.4L393.6 257.7M402 260L402 256M408.9 261.4L410.4 257.7M414.7 265.3L417.6 262.4M418.6 271.1L422.3 269.6" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M409 278h0.01M405.5 284.1h0.01M398.5 284.1h0.01M395 278h0.01M398.5 271.9h0.01M405.5 271.9h0.01" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path class="flow" d="M284 310 V462" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="4 6" fill="none" marker-end="url(#ah)"/>
+<path class="flow" d="M452 310 V462" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="4 6" fill="none" marker-end="url(#ah)"/>
+<path d="M358 350 H372 L378 356 V374 H358 Z M372 350 V356 H378" fill="#1B2B25" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M362 362 H374 M362 367 H374" stroke="#F4EFE3" stroke-opacity="0.4" stroke-width="1"/>
+<text x="368" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.6" text-anchor="middle">modSettings/</text>
+<text x="368" y="420" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.45" letter-spacing="1.8" text-anchor="middle">FILES ONLY</text>
+<path d="M488 470 C536 470 540 380 584 380 H760" fill="none" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M500 532 C548 532 548 456 584 456 H760" fill="none" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M672 384V452" stroke="#F4EFE3" stroke-opacity="0.22" stroke-dasharray="2 3"/>
+<path d="M760 374V462 M766 390V446 M760 418.0H766" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.6" stroke-linecap="round"/>
+<g fill="none" stroke="#F4EFE3" stroke-opacity="0.22" stroke-width="1"><circle cx="591" cy="387" r="2.4"/><circle cx="604" cy="387" r="2.4"/><circle cx="617" cy="387" r="2.4"/><circle cx="630" cy="387" r="2.4"/><circle cx="643" cy="387" r="2.4"/><circle cx="656" cy="387" r="2.4"/><circle cx="669" cy="387" r="2.4"/><circle cx="682" cy="387" r="2.4"/><circle cx="695" cy="387" r="2.4"/><circle cx="708" cy="387" r="2.4"/><circle cx="721" cy="387" r="2.4"/><circle cx="734" cy="387" r="2.4"/><circle cx="747" cy="387" r="2.4"/><circle cx="591" cy="449" r="2.4"/><circle cx="604" cy="449" r="2.4"/><circle cx="617" cy="449" r="2.4"/><circle cx="630" cy="449" r="2.4"/><circle cx="643" cy="449" r="2.4"/><circle cx="656" cy="449" r="2.4"/><circle cx="669" cy="449" r="2.4"/><circle cx="682" cy="449" r="2.4"/><circle cx="695" cy="449" r="2.4"/><circle cx="708" cy="449" r="2.4"/><circle cx="721" cy="449" r="2.4"/><circle cx="734" cy="449" r="2.4"/><circle cx="747" cy="449" r="2.4"/></g>
+<text x="593" y="411" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0.6" text-anchor="start" font-weight="bold">1044</text>
+<text x="593" y="428" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.36000000000000004" letter-spacing="0.2" text-anchor="start">money</text>
+<text x="593" y="441" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.3" letter-spacing="0.2" text-anchor="start">fuel</text>
+<text x="681" y="411" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0.6" text-anchor="start" font-weight="bold">1045</text>
+<text x="681" y="428" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.36000000000000004" letter-spacing="0.2" text-anchor="start">field_work</text>
+<text x="681" y="441" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.3" letter-spacing="0.2" text-anchor="start">tillage</text>
+<text x="760" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.6" text-anchor="end">OLD BRANCH · NOT COUNTED</text>
+<g mask="url(#tapeIn)">
+<rect x="120" y="470" width="604" height="76" fill="#E8E0CD"/>
+<g fill="#0E1713" fill-opacity="0.85"><circle cx="127" cy="477" r="2.4"/><circle cx="140" cy="477" r="2.4"/><circle cx="153" cy="477" r="2.4"/><circle cx="166" cy="477" r="2.4"/><circle cx="179" cy="477" r="2.4"/><circle cx="192" cy="477" r="2.4"/><circle cx="205" cy="477" r="2.4"/><circle cx="218" cy="477" r="2.4"/><circle cx="231" cy="477" r="2.4"/><circle cx="244" cy="477" r="2.4"/><circle cx="257" cy="477" r="2.4"/><circle cx="270" cy="477" r="2.4"/><circle cx="283" cy="477" r="2.4"/><circle cx="296" cy="477" r="2.4"/><circle cx="309" cy="477" r="2.4"/><circle cx="322" cy="477" r="2.4"/><circle cx="335" cy="477" r="2.4"/><circle cx="348" cy="477" r="2.4"/><circle cx="361" cy="477" r="2.4"/><circle cx="374" cy="477" r="2.4"/><circle cx="387" cy="477" r="2.4"/><circle cx="400" cy="477" r="2.4"/><circle cx="413" cy="477" r="2.4"/><circle cx="426" cy="477" r="2.4"/><circle cx="439" cy="477" r="2.4"/><circle cx="452" cy="477" r="2.4"/><circle cx="465" cy="477" r="2.4"/><circle cx="478" cy="477" r="2.4"/><circle cx="491" cy="477" r="2.4"/><circle cx="504" cy="477" r="2.4"/><circle cx="517" cy="477" r="2.4"/><circle cx="530" cy="477" r="2.4"/><circle cx="543" cy="477" r="2.4"/><circle cx="556" cy="477" r="2.4"/><circle cx="569" cy="477" r="2.4"/><circle cx="582" cy="477" r="2.4"/><circle cx="595" cy="477" r="2.4"/><circle cx="608" cy="477" r="2.4"/><circle cx="621" cy="477" r="2.4"/><circle cx="634" cy="477" r="2.4"/><circle cx="647" cy="477" r="2.4"/><circle cx="660" cy="477" r="2.4"/><circle cx="673" cy="477" r="2.4"/><circle cx="686" cy="477" r="2.4"/><circle cx="699" cy="477" r="2.4"/><circle cx="712" cy="477" r="2.4"/><circle cx="127" cy="539" r="2.4"/><circle cx="140" cy="539" r="2.4"/><circle cx="153" cy="539" r="2.4"/><circle cx="166" cy="539" r="2.4"/><circle cx="179" cy="539" r="2.4"/><circle cx="192" cy="539" r="2.4"/><circle cx="205" cy="539" r="2.4"/><circle cx="218" cy="539" r="2.4"/><circle cx="231" cy="539" r="2.4"/><circle cx="244" cy="539" r="2.4"/><circle cx="257" cy="539" r="2.4"/><circle cx="270" cy="539" r="2.4"/><circle cx="283" cy="539" r="2.4"/><circle cx="296" cy="539" r="2.4"/><circle cx="309" cy="539" r="2.4"/><circle cx="322" cy="539" r="2.4"/><circle cx="335" cy="539" r="2.4"/><circle cx="348" cy="539" r="2.4"/><circle cx="361" cy="539" r="2.4"/><circle cx="374" cy="539" r="2.4"/><circle cx="387" cy="539" r="2.4"/><circle cx="400" cy="539" r="2.4"/><circle cx="413" cy="539" r="2.4"/><circle cx="426" cy="539" r="2.4"/><circle cx="439" cy="539" r="2.4"/><circle cx="452" cy="539" r="2.4"/><circle cx="465" cy="539" r="2.4"/><circle cx="478" cy="539" r="2.4"/><circle cx="491" cy="539" r="2.4"/><circle cx="504" cy="539" r="2.4"/><circle cx="517" cy="539" r="2.4"/><circle cx="530" cy="539" r="2.4"/><circle cx="543" cy="539" r="2.4"/><circle cx="556" cy="539" r="2.4"/><circle cx="569" cy="539" r="2.4"/><circle cx="582" cy="539" r="2.4"/><circle cx="595" cy="539" r="2.4"/><circle cx="608" cy="539" r="2.4"/><circle cx="621" cy="539" r="2.4"/><circle cx="634" cy="539" r="2.4"/><circle cx="647" cy="539" r="2.4"/><circle cx="660" cy="539" r="2.4"/><circle cx="673" cy="539" r="2.4"/><circle cx="686" cy="539" r="2.4"/><circle cx="699" cy="539" r="2.4"/><circle cx="712" cy="539" r="2.4"/></g>
+<path d="M224 474V542" stroke="#1E2E27" stroke-opacity="0.3" stroke-dasharray="2 3"/>
+<text x="145" y="501" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#1E2E27" fill-opacity="0.5" letter-spacing="0.6" text-anchor="start" font-weight="bold">1040</text>
+</g>
+<text x="233" y="501" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#1E2E27" fill-opacity="1.0" letter-spacing="0.6" text-anchor="start" font-weight="bold">1041</text>
+<text x="233" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#1E2E27" fill-opacity="0.9" letter-spacing="0.2" text-anchor="start">field_work</text>
+<text x="233" y="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#1E2E27" fill-opacity="0.62" letter-spacing="0.2" text-anchor="start">seeding</text>
+<path d="M312 474V542" stroke="#1E2E27" stroke-opacity="0.3" stroke-dasharray="2 3"/>
+<text x="321" y="501" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#1E2E27" fill-opacity="1.0" letter-spacing="0.6" text-anchor="start" font-weight="bold">1042</text>
+<text x="321" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#1E2E27" fill-opacity="0.9" letter-spacing="0.2" text-anchor="start">money</text>
+<text x="321" y="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#1E2E27" fill-opacity="0.62" letter-spacing="0.2" text-anchor="start">sale</text>
+<path d="M400 474V542" stroke="#1E2E27" stroke-opacity="0.3" stroke-dasharray="2 3"/>
+<text x="409" y="501" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#1E2E27" fill-opacity="1.0" letter-spacing="0.6" text-anchor="start" font-weight="bold">1043</text>
+<text x="409" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#1E2E27" fill-opacity="0.9" letter-spacing="0.2" text-anchor="start">harvest</text>
+<text x="409" y="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#1E2E27" fill-opacity="0.62" letter-spacing="0.2" text-anchor="start">field 12</text>
+<path d="M488 474V542" stroke="#1E2E27" stroke-opacity="0.3" stroke-dasharray="2 3"/>
+<path d="M548 474V542" stroke="#1E2E27" stroke-opacity="0.3" stroke-dasharray="2 3"/>
+<path d="M510.0 516 L538.0 494" stroke="#1E2E27" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="3 3" stroke-linecap="round"/>
+<path d="M496.0 516 H540.0" stroke="#C75B30" stroke-width="2" stroke-linecap="round"/>
+<circle cx="510.0" cy="516" r="3.6" fill="#C75B30"/>
+<text x="557" y="501" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#C75B30" fill-opacity="1.0" letter-spacing="0.6" text-anchor="start" font-weight="bold">1044</text>
+<text x="557" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#1E2E27" fill-opacity="0.9" letter-spacing="0.2" text-anchor="start">session</text>
+<text x="557" y="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#1E2E27" fill-opacity="0.62" letter-spacing="0.2" text-anchor="start">fork 1043</text>
+<path d="M636 474V542" stroke="#1E2E27" stroke-opacity="0.3" stroke-dasharray="2 3"/>
+<text x="645" y="501" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#C75B30" fill-opacity="1.0" letter-spacing="0.6" text-anchor="start" font-weight="bold">1045</text>
+<text x="645" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#1E2E27" fill-opacity="0.9" letter-spacing="0.2" text-anchor="start">worker_stop</text>
+<text x="645" y="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#1E2E27" fill-opacity="0.62" letter-spacing="0.2" text-anchor="start">out of fuel</text>
+<path d="M548 554 H724" stroke="#EC9268" stroke-width="2" stroke-linecap="round"/>
+<text x="232" y="576" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.8" text-anchor="start">LEDGER · APPEND-ONLY</text>
+<text x="518.0" y="576" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="1.6" text-anchor="middle">SAVE RELOADED</text>
+<text x="724" y="576" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#EC9268" fill-opacity="0.95" letter-spacing="1.8" text-anchor="end">ACTIVE BRANCH</text>
+<path class="flow" d="M734 508.0 H798" stroke="#EC9268" stroke-width="1.6" stroke-dasharray="5 5" fill="none" marker-end="url(#ahA)"/>
+<text x="766.0" y="498.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.7" letter-spacing="1.4" text-anchor="middle">BRIDGE</text>
+<text x="766.0" y="528.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.4" text-anchor="middle">LAN</text>
+<rect x="804" y="140" width="172" height="420" rx="26" fill="#0A120F" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.5"/>
+<rect x="814" y="152" width="152" height="396" rx="16" fill="#15221D"/>
+<rect x="872.0" y="145" width="36" height="3" rx="1.5" fill="#F4EFE3" fill-opacity="0.2"/>
+<text x="828" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="1.6" text-anchor="start">FARMLINK</text>
+<circle class="blink" cx="914" cy="176.5" r="3" fill="#F4EFE3" fill-opacity="0.8"/>
+<text x="952" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.4" text-anchor="end">LIVE</text>
+<path d="M834.9 255.1 A27 27 0 1 1 873.1 255.1" fill="none" stroke="#F4EFE3" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round"/>
+<path d="M834.9 255.1 A27 27 0 0 1 860.3 209.7" fill="none" stroke="#F4EFE3" stroke-opacity="0.8" stroke-width="4" stroke-linecap="round"/>
+<path d="M839.9 250.1L842.7 247.3M834 236L838 236M839.9 221.9L842.7 224.7M854 216L854 220M868.1 221.9L865.3 224.7M874 236L870 236M868.1 250.1L865.3 247.3" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M854 236L858.2 218.5" stroke="#F4EFE3" stroke-opacity="0.9" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="854" cy="236" r="3" fill="#F4EFE3" fill-opacity="0.9"/>
+<text x="854" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.4" text-anchor="middle">SPEED</text>
+<path d="M906.9 255.1 A27 27 0 1 1 945.1 255.1" fill="none" stroke="#F4EFE3" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round"/>
+<path d="M906.9 255.1 A27 27 0 0 1 911.5 213.2" fill="none" stroke="#F4EFE3" stroke-opacity="0.8" stroke-width="4" stroke-linecap="round"/>
+<path d="M911.9 250.1L914.7 247.3M906 236L910 236M911.9 221.9L914.7 224.7M926 216L926 220M940.1 221.9L937.3 224.7M946 236L942 236M940.1 250.1L937.3 247.3" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M926 236L916.4 220.8" stroke="#F4EFE3" stroke-opacity="0.9" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="926" cy="236" r="3" fill="#F4EFE3" fill-opacity="0.9"/>
+<text x="926" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.4" text-anchor="middle">ENGINE</text>
+<path d="M826 294H954" stroke="#F4EFE3" stroke-opacity="0.12"/>
+<text x="828" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="1.6" text-anchor="start">WORKERS</text>
+<text x="952" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1" text-anchor="end">2 WORKING</text>
+<rect x="824" y="330" width="132" height="32" rx="6" fill="#1D2D27" stroke="#F4EFE3" stroke-opacity="0.14"/>
+<text x="834" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.8" letter-spacing="1" text-anchor="start">FIELDWORK</text>
+<rect x="908" y="337" width="40" height="18" rx="9" fill="none" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.2"/>
+<text x="928" y="349.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#F4EFE3" fill-opacity="0.85" letter-spacing="1" text-anchor="middle" font-weight="bold">STOP</text>
+<rect x="824" y="370" width="132" height="32" rx="6" fill="#1D2D27" stroke="#F4EFE3" stroke-opacity="0.14"/>
+<text x="834" y="390" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.8" letter-spacing="1" text-anchor="start">DELIVER</text>
+<rect x="908" y="377" width="40" height="18" rx="9" fill="none" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.2"/>
+<text x="928" y="389.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#F4EFE3" fill-opacity="0.85" letter-spacing="1" text-anchor="middle" font-weight="bold">STOP</text>
+<path d="M826 420H954" stroke="#F4EFE3" stroke-opacity="0.12"/>
+<text x="828" y="444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="1.6" text-anchor="start">ALERTS</text>
+<rect x="824" y="456" width="132" height="48" rx="8" fill="#C75B30" fill-opacity="0.14" stroke="#EC9268" stroke-width="1.3"/>
+<circle class="blink" cx="838" cy="473" r="3.5" fill="#EC9268"/>
+<text x="848" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#EC9268" fill-opacity="1" letter-spacing="0.8" text-anchor="start" font-weight="bold">WORKER STOPPED</text>
+<text x="848" y="493" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.8" letter-spacing="0.4" text-anchor="start">out of fuel</text>
+<rect x="868.0" y="540" width="44" height="3" rx="1.5" fill="#F4EFE3" fill-opacity="0.25"/>
+<line x1="232" y1="640" x2="976" y2="640" stroke="#F4EFE3" stroke-opacity="0.14" stroke-width="1"/>
+<text x="232" y="676" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="start">11 EVENT TYPES · KEYED BY SAVE, BRANCH AND SEQ</text>
+<text x="976" y="676" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#EC9268" fill-opacity="0.95" letter-spacing="2.2" text-anchor="end">395 TESTS</text>
+</svg>

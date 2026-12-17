@@ -1,8 +1,7 @@
 ---
 title: 'RustBrush Sign Painter'
 description: 'A Rust desktop app that paints any image onto in-game signs in the survival game Rust — perceptual color matching, dithering, and a path optimizer that cuts mouse travel.'
-featured: true
-order: 5
+featured: false
 thumbnail: '../../assets/projects/rustbrush.svg'
 thumbnailAlt: 'A source image quantized onto a pixel canvas with a limited palette, overlaid with the optimized paint path'
 techStack: ['Rust', 'egui', 'CIEDE2000', 'K-means++', 'Dithering', 'GitHub Actions', 'Claude AI']

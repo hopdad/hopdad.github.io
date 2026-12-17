@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img"><title>Powerstroke pre-purchase inspection</title><desc>A blueprint-style track of ten inspection stages, in order: setup, adapter self-test, key on, cold start, cranking, warm idle, guided tests, drive, hands-on, and verdict, with notes on the cold-start gate, cranking oil pressure, injection pressure at idle, six tests run in FORScan, and hands-on photo questions. Below it, a truck's OBD port feeds an OBD-to-USB adapter whose cable runs to a laptop, with a note that so far it runs on simulated and replayed logs. The laptop shows the verdict screen: of BUY, CAUTION and WALK, WALK is chosen and spelled out in large orange letters, above a health score of 53 out of 100 with a marker where the first scoring version put the same truck, at 84, and a confidence bar that a skipped check lowers. The reasons: coolant bubbling, heavy blowby, a plugged oil cooler, and a dead injector module; one real failure caps the score. Footer: 30 checks, 5 truck profiles, 317 tests.</desc>
+<style>.flow{animation:flow 1.4s linear infinite}@keyframes flow{to{stroke-dashoffset:-20}}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s cubic-bezier(.16,1,.3,1) infinite}@keyframes pulse{0%{transform:scale(.7);opacity:1}100%{transform:scale(2);opacity:0}} @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#132B39"/><stop offset="1" stop-color="#0F2230"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#C75B30" stop-opacity="0.35"/><stop offset="1" stop-color="#C75B30" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<path d="M40 0V800M80 0V800M120 0V800M160 0V800M240 0V800M280 0V800M320 0V800M360 0V800M440 0V800M480 0V800M520 0V800M560 0V800M640 0V800M680 0V800M720 0V800M760 0V800M840 0V800M880 0V800M920 0V800M960 0V800M1040 0V800M1080 0V800M1120 0V800M1160 0V800M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 240H1200M0 280H1200M0 320H1200M0 360H1200M0 440H1200M0 480H1200M0 520H1200M0 560H1200M0 640H1200M0 680H1200M0 720H1200M0 760H1200" stroke="#F4EFE3" stroke-opacity="0.025" stroke-width="1" fill="none"/>
+<path d="M0 0V800M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800M1200 0V800M0 0H1200M0 200H1200M0 400H1200M0 600H1200M0 800H1200" stroke="#F4EFE3" stroke-opacity="0.05" stroke-width="1" fill="none"/>
+<text x="232" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="start">GUIDED INSPECTION · 10 STAGES</text>
+<text x="976" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="end">7.3 · 6.0 POWERSTROKE</text>
+<line x1="273" y1="206" x2="319" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M294 202.5L298 206L294 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="349" y1="206" x2="395" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M370 202.5L374 206L370 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="425" y1="206" x2="471" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M446 202.5L450 206L446 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="501" y1="206" x2="547" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M522 202.5L526 206L522 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="577" y1="206" x2="623" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M598 202.5L602 206L598 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="653" y1="206" x2="699" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M674 202.5L678 206L674 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="729" y1="206" x2="775" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M750 202.5L754 206L750 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="805" y1="206" x2="851" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M826 202.5L830 206L826 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<line x1="881" y1="206" x2="927" y2="206" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1.2"/>
+<path d="M902 202.5L906 206L902 209.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="258" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="258" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">01</text>
+<text x="258" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">SETUP</text>
+<circle cx="334" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="334" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">02</text>
+<text x="334" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">SELF-TEST</text>
+<circle cx="410" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="410" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">03</text>
+<text x="410" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">KEY ON</text>
+<circle cx="486" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="486" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">04</text>
+<text x="486" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">COLD</text>
+<text x="486" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">START</text>
+<circle cx="562" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="562" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">05</text>
+<text x="562" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">CRANKING</text>
+<circle cx="638" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="638" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">06</text>
+<text x="638" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">WARM</text>
+<text x="638" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">IDLE</text>
+<circle cx="714" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="714" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">07</text>
+<text x="714" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">GUIDED</text>
+<text x="714" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">TESTS</text>
+<circle cx="790" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="790" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">08</text>
+<text x="790" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">DRIVE</text>
+<circle cx="866" cy="206" r="12" fill="#132B39" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.3"/>
+<text x="866" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="0.4" text-anchor="middle">09</text>
+<text x="866" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F4EFE3" fill-opacity="0.62" letter-spacing="1.4" text-anchor="middle">HANDS-ON</text>
+<circle cx="942" cy="206" r="34" fill="url(#glow)"/>
+<circle class="pulse" cx="942" cy="206" r="12" fill="none" stroke="#EC9268" stroke-width="1.5"/>
+<circle cx="942" cy="206" r="12" fill="#C75B30"/>
+<text x="942" y="209.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#0B1419" fill-opacity="1" letter-spacing="0.4" text-anchor="middle" font-weight="bold">10</text>
+<text x="942" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#EC9268" fill-opacity="1" letter-spacing="1.4" text-anchor="middle">VERDICT</text>
+<text x="486" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.2" text-anchor="middle">COLD-START GATE</text>
+<line x1="486" y1="150" x2="486" y2="190" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="562" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.2" text-anchor="middle">CRANKING OIL PSI</text>
+<line x1="562" y1="170" x2="562" y2="190" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="638" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.2" text-anchor="middle">INJECTION PSI</text>
+<line x1="638" y1="150" x2="638" y2="190" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="714" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.2" text-anchor="middle">6 FORSCAN TESTS</text>
+<line x1="714" y1="170" x2="714" y2="190" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="866" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.2" text-anchor="middle">PHOTO QUESTIONS</text>
+<line x1="866" y1="150" x2="866" y2="190" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="232" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.8" text-anchor="start">TRUCK · OBD PORT</text>
+<path d="M248 334H398L388 390H258Z" fill="#0E1F29" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M258 342H388L381 382H265Z" fill="none" stroke="#F4EFE3" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M271.5 352h5v7h-5zM285.5 352h5v7h-5zM299.5 352h5v7h-5zM313.5 352h5v7h-5zM327.5 352h5v7h-5zM341.5 352h5v7h-5zM355.5 352h5v7h-5zM369.5 352h5v7h-5zM275.5 368h5v7h-5zM288.4 368h5v7h-5zM301.2 368h5v7h-5zM314.1 368h5v7h-5zM326.9 368h5v7h-5zM339.8 368h5v7h-5zM352.6 368h5v7h-5zM365.5 368h5v7h-5z" fill="#F4EFE3" fill-opacity="0.5"/>
+<line x1="323" y1="390" x2="323" y2="412" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M308 420V412H338V420" fill="none" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1.2"/>
+<rect x="268" y="420" width="110" height="54" rx="8" fill="#0E1F29" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.4"/>
+<text x="323" y="443" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.8" letter-spacing="1.2" text-anchor="middle">OBD-TO-USB</text>
+<text x="323" y="459" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#F4EFE3" fill-opacity="0.45" letter-spacing="1.6" text-anchor="middle">ADAPTER</text>
+<circle cx="366" cy="430" r="2.6" fill="#F4EFE3" fill-opacity="0.7"/>
+<path d="M323.0 474V496C323.0 544 360 590 404 590H437" fill="none" stroke="#F4EFE3" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round"/>
+<path class="flow" d="M323.0 474V496C323.0 544 360 590 404 590H437" fill="none" stroke="#F4EFE3" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="232" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.6" text-anchor="start">SO FAR: SIMULATED</text>
+<text x="232" y="614" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.6" text-anchor="start">AND REPLAYED LOGS</text>
+<rect x="452" y="292" width="498" height="292" rx="12" fill="#0B151B" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="466" y="306" width="470" height="268" rx="4" fill="#122431"/>
+<path d="M434 584H968L960 598H442Z" fill="#0E1F29" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M661.0 584v4h80v-4" fill="none" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="438" y="587" width="10" height="6" rx="1" fill="none" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1"/>
+<text x="488" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.6" text-anchor="start">STAGE 10 / 10 · VERDICT</text>
+<path d="M852 320H911a3 3 0 0 1 3 3V341a3 3 0 0 1 -3 3H852Z" fill="#C75B30"/>
+<rect x="722" y="320" width="192" height="24" rx="3" fill="none" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1"/>
+<text x="746" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#F4EFE3" fill-opacity="0.45" letter-spacing="1.6" text-anchor="middle">BUY</text>
+<line x1="770" y1="320" x2="770" y2="344" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1"/>
+<text x="811" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#F4EFE3" fill-opacity="0.45" letter-spacing="1.6" text-anchor="middle">CAUTION</text>
+<line x1="852" y1="320" x2="852" y2="344" stroke="#F4EFE3" stroke-opacity="0.28" stroke-width="1"/>
+<text x="883" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#0B1419" fill-opacity="1" letter-spacing="1.6" text-anchor="middle" font-weight="bold">WALK</text>
+<line x1="488" y1="358" x2="914" y2="358" stroke="#F4EFE3" stroke-opacity="0.1" stroke-width="1"/>
+<text x="485" y="424" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="64" fill="#EC9268" fill-opacity="1" letter-spacing="6" text-anchor="start" font-weight="bold">WALK</text>
+<text x="488" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.8" text-anchor="start">HEALTH</text>
+<text x="698" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="1" text-anchor="end" font-weight="bold">53 / 100</text>
+<rect x="488" y="466" width="210" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.1"/>
+<rect x="488" y="466" width="111.3" height="7" rx="1" fill="#C75B30"/>
+<line x1="664.4" y1="462" x2="664.4" y2="479" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="2 2"/>
+<text x="664.4" y="492" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1" text-anchor="middle">WAS 84</text>
+<text x="488" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.8" text-anchor="start">CONFIDENCE</text>
+<rect x="488" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.7"/>
+<rect x="509.3" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.7"/>
+<rect x="530.6" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.7"/>
+<rect x="551.9" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.7"/>
+<rect x="573.2" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.7"/>
+<rect x="594.5" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.7"/>
+<rect x="615.8" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.7"/>
+<rect x="637.1" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.1"/>
+<rect x="658.4" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.1"/>
+<rect x="679.7" y="527" width="18.3" height="7" rx="1" fill="#F4EFE3" fill-opacity="0.1"/>
+<text x="488" y="552" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.4" text-anchor="start">A SKIPPED CHECK LOWERS IT</text>
+<text x="744" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.8" text-anchor="start">WHY</text>
+<path d="M745 406l7 7M752 406l-7 7" stroke="#EC9268" stroke-width="1.6" stroke-linecap="round"/>
+<text x="762" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.9" letter-spacing="0.3" text-anchor="start">Coolant bubbling</text>
+<path d="M745 433l7 7M752 433l-7 7" stroke="#EC9268" stroke-width="1.6" stroke-linecap="round"/>
+<text x="762" y="441" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.9" letter-spacing="0.3" text-anchor="start">Heavy blowby</text>
+<path d="M745 460l7 7M752 460l-7 7" stroke="#EC9268" stroke-width="1.6" stroke-linecap="round"/>
+<text x="762" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.9" letter-spacing="0.3" text-anchor="start">Plugged oil cooler</text>
+<path d="M745 487l7 7M752 487l-7 7" stroke="#EC9268" stroke-width="1.6" stroke-linecap="round"/>
+<text x="762" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.9" letter-spacing="0.3" text-anchor="start">Dead injector module</text>
+<line x1="744" y1="518" x2="914" y2="518" stroke="#F4EFE3" stroke-opacity="0.1" stroke-width="1"/>
+<text x="744" y="538" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.4" text-anchor="start">ONE REAL FAILURE</text>
+<text x="744" y="552" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.4" text-anchor="start">CAPS THE SCORE</text>
+<line x1="232" y1="650" x2="976" y2="650" stroke="#F4EFE3" stroke-opacity="0.15" stroke-width="1"/>
+<text x="232" y="684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.8" text-anchor="start">30 CHECKS · 5 TRUCK PROFILES</text>
+<text x="976" y="684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#EC9268" fill-opacity="1.0" letter-spacing="1.6" text-anchor="end">317 TESTS</text>
+</svg>

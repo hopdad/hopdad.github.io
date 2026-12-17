@@ -15,7 +15,7 @@ stats:
     label: 'Species modeled, from mallard to Canada goose'
   - value: '10'
     label: 'Factors in the activity score'
-status: 'active'
+status: 'paused'
 completedDate: 2026-04-08
 category: 'ml'
 ---

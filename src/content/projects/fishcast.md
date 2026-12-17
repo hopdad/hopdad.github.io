@@ -1,10 +1,10 @@
 ---
 title: 'FishCast ML Platform'
-description: "An ML platform that scores fishing activity species by species for Michigan's 4,000+ inland lakes, pairs each score with bait and color picks, and is built to learn from a private catch log."
+description: "An ML platform that scores fishing activity species by species on Michigan's inland lakes, pairs each score with bait and color picks, and is built to learn from a private catch log."
 featured: true
-order: 1
+order: 5
 thumbnail: '../../assets/projects/fishcast.svg'
-thumbnailAlt: 'Lake depth chart with 5-foot contours, a predicted fishing hotspot on a drop-off, and a 7-day bite outlook'
+thumbnailAlt: 'Lake depth chart with 5-foot contours, a predicted fishing hotspot on a drop-off, and bite scores for six species'
 techStack:
   [
     'Python',
@@ -19,15 +19,15 @@ techStack:
     'Claude AI',
   ]
 stats:
-  - value: '4,000+'
-    label: 'Michigan inland lakes covered'
+  - value: '90'
+    label: 'API endpoints across 22 route modules'
   - value: '345'
     label: 'Automated tests across the API and the app'
   - value: '6'
     label: 'Species scored, five with their own ML model'
   - value: '393'
     label: 'Bait and color picks, each with a confidence score'
-status: 'active'
+status: 'paused'
 completedDate: 2026-04-06
 category: 'ml'
 ---
@@ -42,7 +42,7 @@ FishCast scores every lake species by species, in layers. A rules engine weighs 
 
 The back end is FastAPI on Supabase, with PostGIS holding lake outlines and depth contours. The front end is React with a Leaflet map. Ten ingestion modules pull weather, stream gauges, stocking reports, tournaments, satellite water clarity, habitat surveys, and Great Lakes wave forecasts. Every route falls back to demo data when the database is down, so the app always runs.
 
-The design came first, as part of 16 specification documents, including a master build spec and a UI spec. The code was written with Claude against those specs: 91 commits over six days in April 2026, merged through nine pull requests.
+The design came first, as a master build spec and a React prototype of the UI. The code was written with Claude against those two documents: 91 commits over six days in April 2026, merged through nine pull requests.
 
 ## Key features
 

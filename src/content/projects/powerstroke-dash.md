@@ -13,8 +13,8 @@ stats:
     label: 'Build phases, from bench to wireless'
   - value: '14'
     label: 'Unit tests on scaling, alarms, and the simulator'
-githubUrl: 'https://github.com/hopdad/Powerstroke'
-status: 'active'
+githubUrl: 'https://github.com/hopdad/Powerstroke/tree/claude/claude-md-project-plan-zmimdo'
+status: 'paused'
 completedDate: 2026-07-30
 category: 'hardware'
 ---

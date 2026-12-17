@@ -16,6 +16,7 @@ const statusLabel: Record<Project['data']['status'], string> = {
   complete: 'Completed',
   active: 'In development',
   'in-design': 'In design',
+  paused: 'Paused',
 };
 
 const monthYear = (date: Date) =>

@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img"><title>Redstone Test Bench</title><desc>Blueprint of one bench test. On the left, a small redstone circuit is written as three stacked text layers, numbered 2 down to 0, each a grid of characters, with a legend and an input port A and output port Y declared just outside the grid. An arrow marked compile leads to the same circuit drawn in isometric line art inside a test plot with dashed barrier walls: an input port, redstone dust, a repeater, a block with a torch on top, and an output port. A small compass and mirror symbol note that the bench also tries four turns and the mirror image. Below, an oscilloscope strip plots ticks 0 to 40: the input pulse, the output that passes with a check on every tick inside shaded timing windows, and a deliberately broken copy whose one-tick blip is flagged with an X and marked fail. Footer: design, compile, run on 26.3, check every tick; 39 specs and 78 mutants.</desc>
+<style>.flow{animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-16}}.blink{animation:blink 2.4s ease-in-out infinite}@keyframes blink{50%{opacity:.45}} @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#132B39"/><stop offset="1" stop-color="#0F2230"/></linearGradient><radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#C75B30" stop-opacity="0.45"/><stop offset="1" stop-color="#C75B30" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<path d="M0 0V800M40 0V800M80 0V800M120 0V800M160 0V800M200 0V800M240 0V800M280 0V800M320 0V800M360 0V800M400 0V800M440 0V800M480 0V800M520 0V800M560 0V800M600 0V800M640 0V800M680 0V800M720 0V800M760 0V800M800 0V800M840 0V800M880 0V800M920 0V800M960 0V800M1000 0V800M1040 0V800M1080 0V800M1120 0V800M1160 0V800M1200 0V800M0 0H1200M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M0 280H1200M0 320H1200M0 360H1200M0 400H1200M0 440H1200M0 480H1200M0 520H1200M0 560H1200M0 600H1200M0 640H1200M0 680H1200M0 720H1200M0 760H1200M0 800H1200" stroke="#F4EFE3" stroke-opacity="0.03" stroke-width="1" fill="none"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<text x="232" y="108" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="start">DESIGN · RDL LAYERS</text>
+<text x="504" y="108" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="start">GAMETEST 26.3 · WALLED TEST PLOT</text>
+<rect x="232" y="132" width="152" height="70" rx="6" fill="#17374A" stroke="#F4EFE3" stroke-opacity="0.28"/>
+<text x="244" y="149" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.6" text-anchor="start">LAYER 2</text>
+<text x="267.5" y="168" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="281" y="168" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="294.5" y="168" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="308" y="168" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="321.5" y="168" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="335" y="168" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="348.5" y="168" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="267.5" y="181" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="281" y="181" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="294.5" y="181" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="308" y="181" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">T</text>
+<text x="321.5" y="181" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">-</text>
+<text x="335" y="181" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="348.5" y="181" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="267.5" y="194" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="281" y="194" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="294.5" y="194" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="308" y="194" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="321.5" y="194" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="335" y="194" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="348.5" y="194" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<rect x="244" y="208" width="152" height="70" rx="6" fill="#17374A" stroke="#F4EFE3" stroke-opacity="0.28"/>
+<text x="256" y="225" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.6" text-anchor="start">LAYER 1</text>
+<text x="279.5" y="244" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="293" y="244" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="306.5" y="244" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="320" y="244" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="333.5" y="244" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="347" y="244" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="360.5" y="244" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="279.5" y="257" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">-</text>
+<text x="293" y="257" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">&gt;</text>
+<text x="306.5" y="257" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">-</text>
+<text x="320" y="257" font-size="12" fill="#F4EFE3" fill-opacity="0.7" letter-spacing="0" text-anchor="middle">#</text>
+<text x="333.5" y="257" font-size="12" fill="#F4EFE3" fill-opacity="0.7" letter-spacing="0" text-anchor="middle">#</text>
+<text x="347" y="257" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">-</text>
+<text x="360.5" y="257" font-size="12" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">-</text>
+<text x="279.5" y="270" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="293" y="270" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="306.5" y="270" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="320" y="270" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="333.5" y="270" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="347" y="270" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<text x="360.5" y="270" font-size="12" fill="#F4EFE3" fill-opacity="0.22" letter-spacing="0" text-anchor="middle">.</text>
+<circle cx="264" cy="252.7" r="7" fill="none" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1"/>
+<text x="264" y="256.3" font-size="10" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">A</text>
+<circle cx="376" cy="252.7" r="7" fill="none" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1"/>
+<text x="376" y="256.3" font-size="10" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">Y</text>
+<rect x="256" y="284" width="152" height="70" rx="6" fill="#17374A" stroke="#F4EFE3" stroke-opacity="0.28"/>
+<text x="268" y="301" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.6" text-anchor="start">LAYER 0</text>
+<text x="291.5" y="320" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="305" y="320" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="318.5" y="320" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="332" y="320" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="345.5" y="320" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="359" y="320" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="372.5" y="320" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="291.5" y="333" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="305" y="333" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="318.5" y="333" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="332" y="333" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="345.5" y="333" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="359" y="333" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="372.5" y="333" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="291.5" y="346" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="305" y="346" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="318.5" y="346" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="332" y="346" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="345.5" y="346" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="359" y="346" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<text x="372.5" y="346" font-size="12" fill="#F4EFE3" fill-opacity="0.4" letter-spacing="0" text-anchor="middle">#</text>
+<rect x="232" y="368" width="176" height="74" rx="4" fill="none" stroke="#F4EFE3" stroke-opacity="0.2" stroke-dasharray="3 3"/>
+<text x="242" y="384" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="1.6" text-anchor="start">LEGEND</text>
+<text x="246" y="400" font-size="11" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">#</text>
+<text x="258" y="400" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">STONE</text>
+<text x="246" y="413" font-size="11" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">&gt;</text>
+<text x="258" y="413" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">REPEATER</text>
+<text x="332" y="400" font-size="11" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">-</text>
+<text x="344" y="400" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">DUST</text>
+<text x="332" y="413" font-size="11" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">T</text>
+<text x="344" y="413" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">TORCH</text>
+<line x1="240" y1="419" x2="400" y2="419" stroke="#F4EFE3" stroke-opacity="0.14"/>
+<circle cx="246" cy="428.8" r="6" fill="none" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1"/>
+<text x="246" y="432" font-size="9" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">A</text>
+<text x="258" y="432" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">PORT IN</text>
+<circle cx="332" cy="428.8" r="6" fill="none" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1"/>
+<text x="332" y="432" font-size="9" fill="#F4EFE3" fill-opacity="0.95" letter-spacing="0" text-anchor="middle">Y</text>
+<text x="344" y="432" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.2" text-anchor="start">PORT OUT</text>
+<line x1="404" y1="246" x2="478" y2="246" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1.3"/>
+<path d="M471 241 L480 246 L471 251" fill="none" stroke="#F4EFE3" stroke-opacity="0.7" stroke-width="1.3"/>
+<text x="441" y="236" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.4" text-anchor="middle">COMPILE</text>
+<path d="M504 282 L792 426 L792 392 L504 248 Z" fill="#112B3B" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M888 378 L792 426 L792 392 L888 344 Z" fill="#0E2433" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M600 200 L888 344 L792 392 L504 248 Z" fill="#183A4E" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M632 216L536 264M664 232L568 280M696 248L600 296M728 264L632 312M760 280L664 328M792 296L696 344M824 312L728 360M856 328L760 376M568 216L856 360M536 232L824 376" stroke="#F4EFE3" stroke-opacity="0.13" stroke-width="1" fill="none"/>
+<path d="M600 200 L888 344 L888 276 L600 132 Z" fill="#F4EFE3" fill-opacity="0.025" stroke="none"/>
+<path d="M600 200 L504 248 L504 180 L600 132 Z" fill="#F4EFE3" fill-opacity="0.025" stroke="none"/>
+<line x1="600" y1="200" x2="600" y2="132" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="888" y1="344" x2="888" y2="276" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="504" y1="248" x2="504" y2="180" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="600" y1="132" x2="888" y2="276" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="600" y1="132" x2="504" y2="180" stroke="#F4EFE3" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M536 232 L568 248 L568 214 L536 198 Z" fill="#173B50" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M600 232 L568 248 L568 214 L600 198 Z" fill="#143447" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M568 182 L600 198 L568 214 L536 198 Z" fill="#24506A" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="568" cy="198" rx="11" ry="5.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.75" stroke-width="1.2"/>
+<circle cx="568" cy="198" r="1.8" fill="#F4EFE3" fill-opacity="0.8"/>
+<path d="M584 239.3 L616 255.3" fill="none" stroke="#C75B30" stroke-opacity="0.9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="flow" d="M584 239.3 L616 255.3" fill="none" stroke="#EC9268" stroke-width="1.4" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M600 264 L632 280 L632 275.2 L600 259.2 Z" fill="#132F41" stroke="#F4EFE3" stroke-opacity="0.7" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M664 264 L632 280 L632 275.2 L664 259.2 Z" fill="#10283A" stroke="#F4EFE3" stroke-opacity="0.7" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M632 243.2 L664 259.2 L632 275.2 L600 259.2 Z" fill="#1E4459" stroke="#F4EFE3" stroke-opacity="0.7" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M610.9 258.3L634.6 270.1M633.9 264.7L634.6 270.1L623.7 269.8" fill="none" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="627.5" y1="253.2" x2="627.5" y2="239.2" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="2" stroke-linecap="round"/>
+<circle cx="627.5" cy="239.2" r="2.2" fill="#F4EFE3" fill-opacity="0.85"/>
+<line x1="644.8" y1="261.8" x2="644.8" y2="247.9" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="2" stroke-linecap="round"/>
+<circle cx="644.8" cy="247.9" r="2.2" fill="#F4EFE3" fill-opacity="0.85"/>
+<path d="M648 271.3 L680 287.3" fill="none" stroke="#C75B30" stroke-opacity="0.9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="flow" d="M648 271.3 L680 287.3" fill="none" stroke="#EC9268" stroke-width="1.4" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M664 296 L696 312 L696 278 L664 262 Z" fill="#132F41" stroke="#F4EFE3" stroke-opacity="0.62" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M728 296 L696 312 L696 278 L728 262 Z" fill="#10283A" stroke="#F4EFE3" stroke-opacity="0.62" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M696 246 L728 262 L696 278 L664 262 Z" fill="#1E4459" stroke="#F4EFE3" stroke-opacity="0.62" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="696" y1="262" x2="696" y2="245" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="696" cy="241.6" r="3.4" fill="#EC9268"/>
+<path d="M696 312 L728 328 L728 294 L696 278 Z" fill="#132F41" stroke="#F4EFE3" stroke-opacity="0.62" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M760 312 L728 328 L728 294 L760 278 Z" fill="#10283A" stroke="#F4EFE3" stroke-opacity="0.62" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M728 262 L760 278 L728 294 L696 278 Z" fill="#1E4459" stroke="#F4EFE3" stroke-opacity="0.62" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M712 269.3 L744 285.3 L744.6 319.6 L808 351.3" fill="none" stroke="#C75B30" stroke-opacity="0.9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="flow" d="M712 269.3 L744 285.3 L744.6 319.6 L808 351.3" fill="none" stroke="#EC9268" stroke-width="1.4" stroke-dasharray="3 5" stroke-linecap="round"/>
+<path d="M792 360 L824 376 L824 342 L792 326 Z" fill="#173B50" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M856 360 L824 376 L824 342 L856 326 Z" fill="#143447" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M824 310 L856 326 L824 342 L792 326 Z" fill="#24506A" stroke="#F4EFE3" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="824" cy="326" rx="11" ry="5.5" fill="none" stroke="#F4EFE3" stroke-opacity="0.75" stroke-width="1.2"/>
+<circle cx="824" cy="326" r="1.8" fill="#F4EFE3" fill-opacity="0.8"/>
+<line x1="792" y1="392" x2="792" y2="324" stroke="#F4EFE3" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="504" y1="180" x2="792" y2="324" stroke="#F4EFE3" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="888" y1="276" x2="792" y2="324" stroke="#F4EFE3" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="532" y1="207" x2="494" y2="207" stroke="#F4EFE3" stroke-opacity="0.4" stroke-width="1"/>
+<text x="488" y="211" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="1.6" text-anchor="end">IN</text>
+<line x1="860" y1="351" x2="928" y2="351" stroke="#F4EFE3" stroke-opacity="0.4" stroke-width="1"/>
+<text x="934" y="355" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="1.6" text-anchor="start">OUT</text>
+<path d="M883.3 154.7A22 22 0 0 1 899.1 169.9M899.3 181.3A22 22 0 0 1 884.1 197.1M872.7 197.3A22 22 0 0 1 856.9 182.1M856.7 170.7A22 22 0 0 1 871.9 154.9" fill="none" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1.2"/>
+<path d="M901 163.2L899.1 169.9L894 165.2M890.8 199L884.1 197.1L888.8 192M855 188.8L856.9 182.1L862 186.8M865.2 153L871.9 154.9L867.2 160" fill="none" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="878" y1="158" x2="878" y2="150" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.2"/>
+<line x1="896" y1="176" x2="904" y2="176" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.2"/>
+<line x1="878" y1="194" x2="878" y2="202" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.2"/>
+<line x1="860" y1="176" x2="852" y2="176" stroke="#F4EFE3" stroke-opacity="0.5" stroke-width="1.2"/>
+<path d="M878 185V167M874 172L878 167L882 172" fill="none" stroke="#F4EFE3" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="878" y="145" font-size="9" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="0" text-anchor="middle">N</text>
+<line x1="938" y1="156" x2="938" y2="196" stroke="#F4EFE3" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M934 165 L934 187 L920 187 Z" fill="#F4EFE3" fill-opacity="0.5"/>
+<path d="M942 165 L942 187 L956 187 Z" fill="none" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.2"/>
+<text x="906" y="222" font-size="9" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.4" text-anchor="middle">4 TURNS · MIRROR</text>
+<text x="232" y="466" font-size="12" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="2.2" text-anchor="start">OUTPUT · CHECKED EVERY TICK</text>
+<text x="976" y="466" font-size="10" fill="#F4EFE3" fill-opacity="0.45" letter-spacing="1.6" text-anchor="end">20 TICKS = 1 SECOND</text>
+<path d="M320 492H920M320 492v-6M335 492v-3M350 492v-3M365 492v-3M380 492v-3M395 492v-3M410 492v-3M425 492v-3M440 492v-3M455 492v-3M470 492v-6M485 492v-3M500 492v-3M515 492v-3M530 492v-3M545 492v-3M560 492v-3M575 492v-3M590 492v-3M605 492v-3M620 492v-6M635 492v-3M650 492v-3M665 492v-3M680 492v-3M695 492v-3M710 492v-3M725 492v-3M740 492v-3M755 492v-3M770 492v-6M785 492v-3M800 492v-3M815 492v-3M830 492v-3M845 492v-3M860 492v-3M875 492v-3M890 492v-3M905 492v-3M920 492v-6" stroke="#F4EFE3" stroke-opacity="0.35" stroke-width="1" fill="none"/>
+<text x="320" y="480" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="0.5" text-anchor="middle">0</text>
+<text x="470" y="480" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="0.5" text-anchor="middle">10</text>
+<text x="620" y="480" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="0.5" text-anchor="middle">20</text>
+<text x="770" y="480" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="0.5" text-anchor="middle">30</text>
+<text x="920" y="480" font-size="9" fill="#F4EFE3" fill-opacity="0.5" letter-spacing="0.5" text-anchor="middle">40</text>
+<text x="232" y="486" font-size="9" fill="#F4EFE3" fill-opacity="0.45" letter-spacing="1.6" text-anchor="start">TICK</text>
+<rect x="470" y="528" width="90" height="100" fill="#F4EFE3" fill-opacity="0.06" stroke="#F4EFE3" stroke-opacity="0.22" stroke-dasharray="2 3"/>
+<rect x="770" y="528" width="90" height="100" fill="#F4EFE3" fill-opacity="0.06" stroke="#F4EFE3" stroke-opacity="0.22" stroke-dasharray="2 3"/>
+<text x="515" y="521" font-size="9" fill="#F4EFE3" fill-opacity="0.45" letter-spacing="1.2" text-anchor="middle">WINDOW</text>
+<text x="232" y="516" font-size="10" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.6" text-anchor="start">IN</text>
+<path d="M320 520 L470 520 L470 504 L770 504 L770 520 L920 520" fill="none" stroke="#F4EFE3" stroke-opacity="0.6" stroke-width="1.6"/>
+<text x="232" y="552" font-size="10" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.6" text-anchor="start">OUT</text>
+<path d="M320 538 L530 538 L530 556 L830 556 L830 538 L920 538" fill="none" stroke="#F4EFE3" stroke-opacity="0.9" stroke-width="1.8"/>
+<path d="M324.5 571l2.2 2.4l4.2-5.2M339.5 571l2.2 2.4l4.2-5.2M354.5 571l2.2 2.4l4.2-5.2M369.5 571l2.2 2.4l4.2-5.2M384.5 571l2.2 2.4l4.2-5.2M399.5 571l2.2 2.4l4.2-5.2M414.5 571l2.2 2.4l4.2-5.2M429.5 571l2.2 2.4l4.2-5.2M444.5 571l2.2 2.4l4.2-5.2M459.5 571l2.2 2.4l4.2-5.2M474.5 571l2.2 2.4l4.2-5.2M489.5 571l2.2 2.4l4.2-5.2M504.5 571l2.2 2.4l4.2-5.2M519.5 571l2.2 2.4l4.2-5.2M534.5 571l2.2 2.4l4.2-5.2M549.5 571l2.2 2.4l4.2-5.2M564.5 571l2.2 2.4l4.2-5.2M579.5 571l2.2 2.4l4.2-5.2M594.5 571l2.2 2.4l4.2-5.2M609.5 571l2.2 2.4l4.2-5.2M624.5 571l2.2 2.4l4.2-5.2M639.5 571l2.2 2.4l4.2-5.2M654.5 571l2.2 2.4l4.2-5.2M669.5 571l2.2 2.4l4.2-5.2M684.5 571l2.2 2.4l4.2-5.2M699.5 571l2.2 2.4l4.2-5.2M714.5 571l2.2 2.4l4.2-5.2M729.5 571l2.2 2.4l4.2-5.2M744.5 571l2.2 2.4l4.2-5.2M759.5 571l2.2 2.4l4.2-5.2M774.5 571l2.2 2.4l4.2-5.2M789.5 571l2.2 2.4l4.2-5.2M804.5 571l2.2 2.4l4.2-5.2M819.5 571l2.2 2.4l4.2-5.2M834.5 571l2.2 2.4l4.2-5.2M849.5 571l2.2 2.4l4.2-5.2M864.5 571l2.2 2.4l4.2-5.2M879.5 571l2.2 2.4l4.2-5.2M894.5 571l2.2 2.4l4.2-5.2M909.5 571l2.2 2.4l4.2-5.2" fill="none" stroke="#F4EFE3" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="976" y="552" font-size="10" fill="#F4EFE3" fill-opacity="0.75" letter-spacing="1.6" text-anchor="end">PASS</text>
+<text x="232" y="602" font-size="10" fill="#F4EFE3" fill-opacity="0.6" letter-spacing="1.6" text-anchor="start">MUTANT</text>
+<path d="M320 588 L530 588 L530 606 L650 606 L650 588 L665 588 L665 606 L830 606 L830 588 L920 588" fill="none" stroke="#EC9268" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M650 606V588H665V606" fill="none" stroke="#EC9268" stroke-width="2"/>
+<path d="M324.5 621l2.2 2.4l4.2-5.2M339.5 621l2.2 2.4l4.2-5.2M354.5 621l2.2 2.4l4.2-5.2M369.5 621l2.2 2.4l4.2-5.2M384.5 621l2.2 2.4l4.2-5.2M399.5 621l2.2 2.4l4.2-5.2M414.5 621l2.2 2.4l4.2-5.2M429.5 621l2.2 2.4l4.2-5.2M444.5 621l2.2 2.4l4.2-5.2M459.5 621l2.2 2.4l4.2-5.2M474.5 621l2.2 2.4l4.2-5.2M489.5 621l2.2 2.4l4.2-5.2M504.5 621l2.2 2.4l4.2-5.2M519.5 621l2.2 2.4l4.2-5.2M534.5 621l2.2 2.4l4.2-5.2M549.5 621l2.2 2.4l4.2-5.2M564.5 621l2.2 2.4l4.2-5.2M579.5 621l2.2 2.4l4.2-5.2M594.5 621l2.2 2.4l4.2-5.2M609.5 621l2.2 2.4l4.2-5.2M624.5 621l2.2 2.4l4.2-5.2M639.5 621l2.2 2.4l4.2-5.2M669.5 621l2.2 2.4l4.2-5.2M684.5 621l2.2 2.4l4.2-5.2M699.5 621l2.2 2.4l4.2-5.2M714.5 621l2.2 2.4l4.2-5.2M729.5 621l2.2 2.4l4.2-5.2M744.5 621l2.2 2.4l4.2-5.2M759.5 621l2.2 2.4l4.2-5.2M774.5 621l2.2 2.4l4.2-5.2M789.5 621l2.2 2.4l4.2-5.2M804.5 621l2.2 2.4l4.2-5.2M819.5 621l2.2 2.4l4.2-5.2M834.5 621l2.2 2.4l4.2-5.2M849.5 621l2.2 2.4l4.2-5.2M864.5 621l2.2 2.4l4.2-5.2M879.5 621l2.2 2.4l4.2-5.2M894.5 621l2.2 2.4l4.2-5.2M909.5 621l2.2 2.4l4.2-5.2" fill="none" stroke="#F4EFE3" stroke-opacity="0.4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="657.5" cy="620" r="18" fill="url(#glow)"/>
+<line x1="657.5" y1="592" x2="657.5" y2="612" stroke="#EC9268" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="2 2"/>
+<path class="blink" d="M653 615.5l9 9M662 615.5l-9 9" stroke="#EC9268" stroke-width="2.2" stroke-linecap="round"/>
+<text x="673" y="600" font-size="9" fill="#EC9268" fill-opacity="1" letter-spacing="1.4" text-anchor="start">1-TICK BLIP</text>
+<text x="976" y="602" font-size="10" fill="#EC9268" fill-opacity="1" letter-spacing="1.6" text-anchor="end">FAIL</text>
+<line x1="232" y1="650" x2="976" y2="650" stroke="#F4EFE3" stroke-opacity="0.15"/>
+<text x="232" y="684" font-size="12" fill="#F4EFE3" fill-opacity="0.55" letter-spacing="1.8" text-anchor="start">DESIGN → COMPILE → RUN ON 26.3 → CHECK EVERY TICK</text>
+<text x="976" y="684" font-size="12" fill="#EC9268" fill-opacity="1" letter-spacing="1.8" text-anchor="end">39 SPECS · 78 MUTANTS</text>
+</g></svg>

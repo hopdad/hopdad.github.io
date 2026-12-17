@@ -35,7 +35,7 @@ const categoryLabel = {
   ml: 'Machine learning',
   engineering: 'Process engineering',
 };
-const statusLabel = { active: 'In development', 'in-design': 'In design' };
+const statusLabel = { active: 'In development', 'in-design': 'In design', paused: 'Paused' };
 
 function frontmatter(source) {
   const block = source.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
@@ -63,7 +63,9 @@ const card = ({ title, meta, art }) => `<!doctype html>
     radial-gradient(640px circle at 0 0, rgb(236 146 104 / 0.12), transparent 70%),
     linear-gradient(160deg, #1B3A4B, #132B39); }
   .text { position: absolute; left: 72px; top: 68px; bottom: 64px; width: 420px; display: flex; flex-direction: column; }
-  .eyebrow { font: 500 15px/1.4 'Mono'; letter-spacing: .16em; text-transform: uppercase; color: #EC9268; display: flex; align-items: center; gap: 16px; }
+  .eyebrow { font: 500 15px/1.4 'Mono'; letter-spacing: .16em; text-transform: uppercase; color: #EC9268; display: flex; align-items: center; gap: 16px; white-space: nowrap; }
+  /* Long labels ("Machine learning · In development") tighten up to stay on one line. */
+  .eyebrow.long { font-size: 14px; letter-spacing: .1em; }
   .eyebrow::before { content: ''; flex: none; width: 40px; height: 1.5px; background: currentColor; opacity: .7; }
   h1 { margin: 34px 0 0; font-family: 'Fraunces'; font-variation-settings: 'opsz' 144; font-weight: 500;
     font-size: 64px; line-height: 1.03; letter-spacing: -0.03em; }
@@ -76,7 +78,7 @@ const card = ({ title, meta, art }) => `<!doctype html>
   .art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 </style></head><body>
   <div class="text">
-    <div class="eyebrow">${escape(meta)}</div>
+    <div class="eyebrow${meta.length > 30 ? ' long' : ''}">${escape(meta)}</div>
     <h1>${escape(title)}</h1>
     <div class="foot">${logo}<div><div class="name">Derrick Hopson</div><div class="url">hopdad.github.io</div></div></div>
   </div>

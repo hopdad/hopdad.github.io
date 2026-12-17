@@ -2,7 +2,7 @@
 title: 'Titan Yard & Dock Platform'
 description: "One system for a distribution center's yard, dock, and building — an event-sourced core that every future module plugs into, starting with yard management."
 featured: true
-order: 3
+order: 2
 thumbnail: '../../assets/projects/titan.svg'
 thumbnailAlt: 'System diagram: gate, yard, and dock events flowing into an append-only event log, projected out to floor tablets and an HQ dashboard'
 techStack:
